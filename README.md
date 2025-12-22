@@ -1,6 +1,6 @@
-Name: **TCHINDA FOGANG PIERRE LEGARND**
-Matricule: **24H2001**
-Niveau: **L2**
+- Name: **TCHINDA FOGANG PIERRE LEGARND**
+- Matricule: **24H2001**
+- Niveau: **L2**
 ### UE: **ICT207 - Programmation en Java**
 
 ------------------------------------
