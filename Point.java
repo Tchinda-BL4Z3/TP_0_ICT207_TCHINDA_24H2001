@@ -1,9 +1,7 @@
 public class Point{
     public static void main(String[] args) {
 
-        System.out.print("\n\t[ Creation d'une class : `Point(x, y)`         ] ");   
-        System.out.print("\n\t[ coordonnée (x, y) : class `Point`            ] ");   
-        System.out.print("\n\t[ Manipulation avec class : `deplacer(dx, dy)` ] \n\n");   
+        System.out.println("\n\t ======[ Creation d'une class : `Point(x, y)` ]====== \n");    
     }
 
     double x, y;
