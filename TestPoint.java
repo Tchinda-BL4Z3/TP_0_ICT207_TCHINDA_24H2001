@@ -35,18 +35,18 @@ public class TestPoint {
         // Création (appel constructeur par défaut)
         Point p2 = new Point();       
         // Création d'un troisième point
-        Point p3 = new Point(5, 5);
+        Point p3 = new Point(3, 1);
 
-        System.out.println("\n\t [ Coordonnées initiales P2: " + p2.x + " ," + p2.y +" ]");
+        System.out.println("\n\t ======[ Creation de Points Coordonnees(x, y) ]======");
+        System.out.println("\n\t [ Coordonnées initiales P2: " + p2.x + " ," + p2.y +" ] \n");
         
-        System.out.print("\t P3 -> ");
+        System.out.print("\t ==> Point : P3 ");
         p3.afficher();
 
-        System.out.println("\t [ Distance P1-P2: " + p1.distance(p2) +" ]");
-
-        System.out.println("\t [ Déplacement de P3 de (-3, -2)...");
+        System.out.println("\t [ Distance P1 - P2: " + p1.distance(p2) +" ] \n");
+        System.out.println("\t [ Déplacement de P3 de (-3, -2) ]");
         p3.deplacer(-3, -2);
-        System.out.print("\n\t P3 après déplacement -> ");
+        System.out.print("\n\t ==> P3 après déplacement : ");
         p3.afficher();
         System.out.print("\n");
     }
