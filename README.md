@@ -1,9 +1,9 @@
-- Name: **TCHINDA FOGANG PIERRE LEGARND**
-- Matricule: **24H2001**
-- Niveau: **L2**
-### UE: **ICT207 - Programmation en Java**
 
-------------------------------------
+#### Name: **TCHINDA FOGANG PIERRE LEGARND**
+#### Matricule: **24H2001**
+#### Niveau: **L2**
+## UE : **ICT207 - Programmation en Java**
+
 - **Application 1 & 2** : *Classe Point* 
 
 ### Exercice : Manipulation de la Classe Point
@@ -126,4 +126,36 @@ Cet exercice montre comment étendre une classe existante sans réécrire le cod
 ```bash
     # Ou tous simplement avec :
     java TestVoitureConcept.java
+```
+------------------------------------
+
+- **Application 6** : Héritage et Polymorphisme en Java( Animals )
+### Description :
+Ce projet est une implémentation en Java d'un diagramme de classes UML portant sur les concepts fondamentaux de la Programmation Orientée Objet (POO) : l'héritage, l'encapsulation, la surcharge et la redéfinition de méthodes (polymorphisme).
+
+### Fonctionnalités :
+- **Animal** : Classe de base contenant le nom et les méthodes de cri génériques.
+- **Pangolin** : Hérite d'Animal, possède un nombre d'écailles.
+- **PangolinALongueQueue** : Spécialisation du Pangolin avec une longueur de queue spécifique.
+- **Canard** : Hérite d'Animal, possède une couleur de plumes.
+- **Prof** : Hérite d'Animal (par extension humoristique du modèle), possède un nombre d'étudiants et une méthode unique *endormir()*.
+
+### Apprentissage :
+- **Héritage** (extends) : Extension des fonctionnalités d'une classe parente vers des classes enfants.
+- **Encapsulation** : Utilisation des modificateurs de visibilité :
+*protected (#)* pour le nom (accessible aux enfants).
+*private (-)* pour les attributs spécifiques.
+*public (+)* pour les méthodes.
+- **Surcharge** (Overloading) : La méthode crier() et *getNom()* sont présentes sous plusieurs signatures dans la classe Animal.
+- **Redéfinition** (Overriding) : Chaque sous-classe réimplémente crier() et toString() pour un comportement spécifique.
+- **Polymorphisme** : Capacité d'utiliser un objet de type Canard ou Prof là où un Animal est attendu.
+
+### Comment exécuter :
+```bash
+    javac TestAnimal.java
+    java TestAnimal
+```
+```bash
+    # Ou tous simplement avec :
+    java TestAnimal.java
 ```
