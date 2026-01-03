@@ -1,28 +1,26 @@
 abstract class Vehicule {
-
     int type; 
-
     public abstract void seDeplacer();
 }
 
 class Train extends Vehicule {
     @Override
     public void seDeplacer() {
-        System.out.println("\t [ Class : Train   ]\n\t : Le train se déplace sur des rails. ");
+        System.out.println("\t Class [Train] \t : Le train se déplace sur des rails. \n");
     }
 }
 
 class Voiture extends Vehicule {
     @Override
     public void seDeplacer() {
-        System.out.println("\t [ Class : Voiture ]\n\t : La voiture se déplace sur la route. ");
+        System.out.println("\t Class [Voiture] : La voiture se déplace sur la route. \n");
     }
 }
 
 class Bateau extends Vehicule {
     @Override
     public void seDeplacer() {
-        System.out.println("\t [ Class : Bateau  ]\n\t : Le bateau se déplace sur l'eau. \n");
+        System.out.println("\t Class [Bateau]\t : Le bateau se déplace sur l'eau. \n");
     }
 }
 
